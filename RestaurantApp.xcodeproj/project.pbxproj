@@ -1,0 +1,628 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D135E8372EC6237A006036E5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8342EC62379006036E5 /* ContentView.swift */; };
+		D135E8382EC6237A006036E5 /* RestaurantAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8352EC62379006036E5 /* RestaurantAppApp.swift */; };
+		D135E83B2EC6237D006036E5 /* RestaurantAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8392EC6237D006036E5 /* RestaurantAppTests.swift */; };
+		D135E83F2EC62381006036E5 /* RestaurantAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E83C2EC62381006036E5 /* RestaurantAppUITests.swift */; };
+		D135E8402EC62381006036E5 /* RestaurantAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E83D2EC62381006036E5 /* RestaurantAppUITestsLaunchTests.swift */; };
+		D135E8452EC623E5006036E5 /* OrderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8442EC623E2006036E5 /* OrderManager.swift */; };
+		D135E8472EC623FB006036E5 /* OrderRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8462EC623F9006036E5 /* OrderRowView.swift */; };
+		D135E8492EC62421006036E5 /* OrderQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8482EC6241E006036E5 /* OrderQueue.swift */; };
+		D135E84B2EC62431006036E5 /* Chef.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E84A2EC6242F006036E5 /* Chef.swift */; };
+		D135E84D2EC62448006036E5 /* Courier.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E84C2EC62445006036E5 /* Courier.swift */; };
+		D135E84F2EC62460006036E5 /* DeliveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E84E2EC6245E006036E5 /* DeliveryService.swift */; };
+		D135E8512EC62480006036E5 /* OrderStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8502EC6247E006036E5 /* OrderStatus.swift */; };
+		D135E8532EC62490006036E5 /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = D135E8522EC6248E006036E5 /* Order.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D135E8182EC6235C006036E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D135E8022EC6235B006036E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D135E8092EC6235B006036E5;
+			remoteInfo = RestaurantApp;
+		};
+		D135E8222EC6235C006036E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D135E8022EC6235B006036E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D135E8092EC6235B006036E5;
+			remoteInfo = RestaurantApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D135E80A2EC6235B006036E5 /* RestaurantApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RestaurantApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D135E8172EC6235C006036E5 /* RestaurantAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RestaurantAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D135E8212EC6235C006036E5 /* RestaurantAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RestaurantAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D135E8342EC62379006036E5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D135E8352EC62379006036E5 /* RestaurantAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantAppApp.swift; sourceTree = "<group>"; };
+		D135E8392EC6237D006036E5 /* RestaurantAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantAppTests.swift; sourceTree = "<group>"; };
+		D135E83C2EC62381006036E5 /* RestaurantAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantAppUITests.swift; sourceTree = "<group>"; };
+		D135E83D2EC62381006036E5 /* RestaurantAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D135E8442EC623E2006036E5 /* OrderManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderManager.swift; sourceTree = "<group>"; };
+		D135E8462EC623F9006036E5 /* OrderRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderRowView.swift; sourceTree = "<group>"; };
+		D135E8482EC6241E006036E5 /* OrderQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderQueue.swift; sourceTree = "<group>"; };
+		D135E84A2EC6242F006036E5 /* Chef.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chef.swift; sourceTree = "<group>"; };
+		D135E84C2EC62445006036E5 /* Courier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Courier.swift; sourceTree = "<group>"; };
+		D135E84E2EC6245E006036E5 /* DeliveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryService.swift; sourceTree = "<group>"; };
+		D135E8502EC6247E006036E5 /* OrderStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderStatus.swift; sourceTree = "<group>"; };
+		D135E8522EC6248E006036E5 /* Order.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D135E8072EC6235B006036E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E8142EC6235C006036E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E81E2EC6235C006036E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D135E8012EC6235B006036E5 = {
+			isa = PBXGroup;
+			children = (
+				D135E8362EC62379006036E5 /* RestaurantApp */,
+				D135E83A2EC6237D006036E5 /* RestaurantAppTests */,
+				D135E83E2EC62381006036E5 /* RestaurantAppUITests */,
+				D135E80B2EC6235B006036E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D135E80B2EC6235B006036E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D135E80A2EC6235B006036E5 /* RestaurantApp.app */,
+				D135E8172EC6235C006036E5 /* RestaurantAppTests.xctest */,
+				D135E8212EC6235C006036E5 /* RestaurantAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D135E8362EC62379006036E5 /* RestaurantApp */ = {
+			isa = PBXGroup;
+			children = (
+				D135E8352EC62379006036E5 /* RestaurantAppApp.swift */,
+				D135E8412EC6239A006036E5 /* Models */,
+				D135E8422EC623AB006036E5 /* Actors */,
+				D135E8432EC623CA006036E5 /* Views */,
+				D135E8442EC623E2006036E5 /* OrderManager.swift */,
+			);
+			path = RestaurantApp;
+			sourceTree = "<group>";
+		};
+		D135E83A2EC6237D006036E5 /* RestaurantAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				D135E8392EC6237D006036E5 /* RestaurantAppTests.swift */,
+			);
+			path = RestaurantAppTests;
+			sourceTree = "<group>";
+		};
+		D135E83E2EC62381006036E5 /* RestaurantAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D135E83C2EC62381006036E5 /* RestaurantAppUITests.swift */,
+				D135E83D2EC62381006036E5 /* RestaurantAppUITestsLaunchTests.swift */,
+			);
+			path = RestaurantAppUITests;
+			sourceTree = "<group>";
+		};
+		D135E8412EC6239A006036E5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D135E8522EC6248E006036E5 /* Order.swift */,
+				D135E8502EC6247E006036E5 /* OrderStatus.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D135E8422EC623AB006036E5 /* Actors */ = {
+			isa = PBXGroup;
+			children = (
+				D135E8482EC6241E006036E5 /* OrderQueue.swift */,
+				D135E84A2EC6242F006036E5 /* Chef.swift */,
+				D135E84E2EC6245E006036E5 /* DeliveryService.swift */,
+				D135E84C2EC62445006036E5 /* Courier.swift */,
+			);
+			path = Actors;
+			sourceTree = "<group>";
+		};
+		D135E8432EC623CA006036E5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D135E8342EC62379006036E5 /* ContentView.swift */,
+				D135E8462EC623F9006036E5 /* OrderRowView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D135E8092EC6235B006036E5 /* RestaurantApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D135E82B2EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantApp" */;
+			buildPhases = (
+				D135E8062EC6235B006036E5 /* Sources */,
+				D135E8072EC6235B006036E5 /* Frameworks */,
+				D135E8082EC6235B006036E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RestaurantApp;
+			packageProductDependencies = (
+			);
+			productName = RestaurantApp;
+			productReference = D135E80A2EC6235B006036E5 /* RestaurantApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D135E8162EC6235C006036E5 /* RestaurantAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D135E82E2EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantAppTests" */;
+			buildPhases = (
+				D135E8132EC6235C006036E5 /* Sources */,
+				D135E8142EC6235C006036E5 /* Frameworks */,
+				D135E8152EC6235C006036E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D135E8192EC6235C006036E5 /* PBXTargetDependency */,
+			);
+			name = RestaurantAppTests;
+			packageProductDependencies = (
+			);
+			productName = RestaurantAppTests;
+			productReference = D135E8172EC6235C006036E5 /* RestaurantAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D135E8202EC6235C006036E5 /* RestaurantAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D135E8312EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantAppUITests" */;
+			buildPhases = (
+				D135E81D2EC6235C006036E5 /* Sources */,
+				D135E81E2EC6235C006036E5 /* Frameworks */,
+				D135E81F2EC6235C006036E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D135E8232EC6235C006036E5 /* PBXTargetDependency */,
+			);
+			name = RestaurantAppUITests;
+			packageProductDependencies = (
+			);
+			productName = RestaurantAppUITests;
+			productReference = D135E8212EC6235C006036E5 /* RestaurantAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D135E8022EC6235B006036E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D135E8092EC6235B006036E5 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D135E8162EC6235C006036E5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D135E8092EC6235B006036E5;
+					};
+					D135E8202EC6235C006036E5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D135E8092EC6235B006036E5;
+					};
+				};
+			};
+			buildConfigurationList = D135E8052EC6235B006036E5 /* Build configuration list for PBXProject "RestaurantApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D135E8012EC6235B006036E5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D135E80B2EC6235B006036E5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D135E8092EC6235B006036E5 /* RestaurantApp */,
+				D135E8162EC6235C006036E5 /* RestaurantAppTests */,
+				D135E8202EC6235C006036E5 /* RestaurantAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D135E8082EC6235B006036E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E8152EC6235C006036E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E81F2EC6235C006036E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D135E8062EC6235B006036E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D135E8472EC623FB006036E5 /* OrderRowView.swift in Sources */,
+				D135E84B2EC62431006036E5 /* Chef.swift in Sources */,
+				D135E8532EC62490006036E5 /* Order.swift in Sources */,
+				D135E8452EC623E5006036E5 /* OrderManager.swift in Sources */,
+				D135E8512EC62480006036E5 /* OrderStatus.swift in Sources */,
+				D135E8372EC6237A006036E5 /* ContentView.swift in Sources */,
+				D135E84D2EC62448006036E5 /* Courier.swift in Sources */,
+				D135E84F2EC62460006036E5 /* DeliveryService.swift in Sources */,
+				D135E8382EC6237A006036E5 /* RestaurantAppApp.swift in Sources */,
+				D135E8492EC62421006036E5 /* OrderQueue.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E8132EC6235C006036E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D135E83B2EC6237D006036E5 /* RestaurantAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D135E81D2EC6235C006036E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D135E83F2EC62381006036E5 /* RestaurantAppUITests.swift in Sources */,
+				D135E8402EC62381006036E5 /* RestaurantAppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D135E8192EC6235C006036E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D135E8092EC6235B006036E5 /* RestaurantApp */;
+			targetProxy = D135E8182EC6235C006036E5 /* PBXContainerItemProxy */;
+		};
+		D135E8232EC6235C006036E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D135E8092EC6235B006036E5 /* RestaurantApp */;
+			targetProxy = D135E8222EC6235C006036E5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D135E8292EC6235C006036E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D135E82A2EC6235C006036E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D135E82C2EC6235C006036E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D135E82D2EC6235C006036E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D135E82F2EC6235C006036E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RestaurantApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RestaurantApp";
+			};
+			name = Debug;
+		};
+		D135E8302EC6235C006036E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RestaurantApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RestaurantApp";
+			};
+			name = Release;
+		};
+		D135E8322EC6235C006036E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RestaurantApp;
+			};
+			name = Debug;
+		};
+		D135E8332EC6235C006036E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sophiatacsh.RestaurantAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RestaurantApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D135E8052EC6235B006036E5 /* Build configuration list for PBXProject "RestaurantApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D135E8292EC6235C006036E5 /* Debug */,
+				D135E82A2EC6235C006036E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D135E82B2EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D135E82C2EC6235C006036E5 /* Debug */,
+				D135E82D2EC6235C006036E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D135E82E2EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D135E82F2EC6235C006036E5 /* Debug */,
+				D135E8302EC6235C006036E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D135E8312EC6235C006036E5 /* Build configuration list for PBXNativeTarget "RestaurantAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D135E8322EC6235C006036E5 /* Debug */,
+				D135E8332EC6235C006036E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D135E8022EC6235B006036E5 /* Project object */;
+}
